@@ -1,1 +1,19 @@
-Welcome to the axis-framework wiki!
+# Axis Framework - A WordPress Plugin Framework
+## 튜토리얼
+* 튜토리얼
+  * 생짜로 플러그인 짜기
+  * 액시스 기반으로 플러그인 작성
+    * 부트스트랩
+    * 콜백 오브젝트
+    * 콘트롤러
+    * 모델
+    * 뷰 - 심플 뷰
+    * 뷰 클래스 - 템플릿
+  * 액시스의 방법
+    * 액시스의 주요 개념
+    * 부트스트래핑과 콜백 오브젝트
+    * MVC
+
+##
+
+
